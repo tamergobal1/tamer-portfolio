@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#06070c">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Digital marketing in Dubai portfolio by Tamer: social media content, short-form video ads, Reels, TikTok and UGC made with AI. See the work.">
 <link rel="canonical" href="https://tamer-portfolio-fowp.vercel.app/">
@@ -18,7 +18,7 @@
 <title>Digital Marketing in Dubai | Tamer – Content &amp; UGC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
 <style>
 /* Layout: Aurora orb hero (bilingual, RTL/LTR switch) leading straight into a filterable content gallery grouped by content type. Single dark look by choice. */
 :root{
@@ -206,7 +206,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     </form>
   </div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Topics" style="display:flex;gap:16px;flex-wrap:wrap;width:100%;direction:ltr"><a href="/ugc-video-ads-dubai" style="color:inherit">UGC video ads in Dubai</a><a href="/short-form-video-ads-dubai" style="color:inherit">Short-form video ads in Dubai</a><a href="/social-media-content-dubai" style="color:inherit">Social media content in Dubai</a></nav><span><span class="ar">© ٢٠٢٦ تامر</span><span class="en">© 2026 Tamer</span></span><span><span class="ar">الإمارات</span><span class="en">UAE</span></span></div></footer>
+<footer><div class="wrap"><nav aria-label="Topics" style="display:flex;gap:16px;flex-wrap:wrap;width:100%;direction:ltr"><a href="/digital-marketing-strategy-dubai" style="color:inherit">Digital marketing strategy in Dubai</a><a href="/digital-marketing-campaigns-dubai" style="color:inherit">Digital marketing campaigns in Dubai</a></nav><span><span class="ar">© ٢٠٢٦ تامر</span><span class="en">© 2026 Tamer</span></span><span><span class="ar">الإمارات</span><span class="en">UAE</span></span></div></footer>
 </div>
 
 <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Video player"><div><video id="pv" controls playsinline></video><div class="cap" id="pcap"></div></div><button class="x" id="px" type="button" aria-label="Close">×</button></div>
@@ -221,31 +221,31 @@ const TYPES=[
   {id:'ugc',    ar:'محتوى UGC', en:'UGC', color:'#ffd27a'}
 ];
 let ITEMS=[
-  {type:'motion', src:'karak-meem-ad.mp4', poster:'karak-meem-poster.jpg',
+  {type:'motion', src:'karak-meem-ad.mp4', poster:'karak-meem-poster.webp',
    ar:{t:'كرك ميم · إعلان عرض يومي', s:'إعلان متحرك ١٢ ثانية · علامة تجريبية'},
    en:{t:'Karak Meem · daily offer ad', s:'12-second motion ad · concept brand'}},
-  {type:'motion', src:'noor-oud-ad.mp4', poster:'noor-oud-poster.jpg',
+  {type:'motion', src:'noor-oud-ad.mp4', poster:'noor-oud-poster.webp',
    ar:{t:'نور العود · إعلان عطر فاخر', s:'إعلان متحرك ١٢ ثانية · علامة تجريبية'},
    en:{t:'Noor Oud · luxury perfume ad', s:'12-second motion ad · concept brand'}},
-  {type:'motion', src:'souq-smart-ad.mp4', poster:'souq-smart-poster.jpg',
+  {type:'motion', src:'souq-smart-ad.mp4', poster:'souq-smart-poster.webp',
    ar:{t:'سوق سمارت · تخفيضات سريعة', s:'إعلان متحرك ١٠ ثوانٍ · علامة تجريبية'},
    en:{t:'Souq Smart · flash sale ad', s:'10-second motion ad · concept brand'}},
-  {type:'motion', src:'smash-lab-ad.mp4', poster:'smash-lab-poster.jpg',
+  {type:'motion', src:'smash-lab-ad.mp4', poster:'smash-lab-poster.webp',
    ar:{t:'سماش لاب · إعلان مطعم برغر', s:'إعلان متحرك ١٠ ثوانٍ · علامة تجريبية'},
    en:{t:'Smash Lab · burger ad', s:'10-second motion ad · concept brand'}},
-  {type:'reels', src:'glow-lab-reel.mp4', poster:'glow-lab-poster.jpg',
+  {type:'reels', src:'glow-lab-reel.mp4', poster:'glow-lab-poster.webp',
    ar:{t:'جلو لاب · روتين العناية في ٣ خطوات', s:'ريل إنستغرام ١٢ ثانية · علامة تجريبية'},
    en:{t:'Glow Lab · 3-step skincare routine', s:'12-second Instagram Reel · concept brand'}},
-  {type:'tiktok', src:'pulse-gym-tiktok.mp4', poster:'pulse-gym-poster.jpg',
+  {type:'tiktok', src:'pulse-gym-tiktok.mp4', poster:'pulse-gym-poster.webp',
    ar:{t:'بالس جيم · POV أول أسبوع', s:'فيديو تيك توك ١٠ ثوانٍ · علامة تجريبية'},
    en:{t:'Pulse Gym · first-week POV', s:'10-second TikTok · concept brand'}},
-  {type:'shorts', src:'sada-buds-short.mp4', poster:'sada-buds-poster.jpg',
+  {type:'shorts', src:'sada-buds-short.mp4', poster:'sada-buds-poster.webp',
    ar:{t:'صدى · إعلان سماعات لاسلكية', s:'يوتيوب شورتس ١٤ ثانية · علامة تجريبية'},
    en:{t:'Sada · wireless earbuds ad', s:'14-second YouTube Short · concept brand'}},
-  {type:'ugc', src:'lamaa-ugc.mp4', poster:'lamaa-ugc-poster.jpg',
+  {type:'ugc', src:'lamaa-ugc.mp4', poster:'lamaa-ugc-poster.webp',
    ar:{t:'لمعة · تجربة عاملة فندق مع المنظّف', s:'فيديو UGC ٢٠ ثانية مع صوت · علامة تجريبية'},
    en:{t:'Lamaa · a hotel cleaner\'s honest take', s:'20-second UGC video with sound · concept brand'}},
-  {type:'ugc', src:'noor-oud-ugc.mp4', poster:'noor-oud-ugc-poster.jpg',
+  {type:'ugc', src:'noor-oud-ugc.mp4', poster:'noor-oud-ugc-poster.webp',
    ar:{t:'نور العود · رجل أعمال وعطره المميّز', s:'فيديو UGC ٢١ ثانية مع صوت · علامة تجريبية'},
    en:{t:'Noor Oud · a businessman\'s signature scent', s:'21-second UGC video with sound · concept brand'}}
 ];

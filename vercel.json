@@ -1,6 +1,49 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
-    { "source": "/(.*)\\.(mp4|jpg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/(.*)\\.(mp4|jpg|webp|svg)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/ugc-video-ads-dubai",
+      "destination": "/digital-marketing-campaigns-dubai",
+      "permanent": true
+    },
+    {
+      "source": "/short-form-video-ads-dubai",
+      "destination": "/digital-marketing-campaigns-dubai",
+      "permanent": true
+    },
+    {
+      "source": "/social-media-content-dubai",
+      "destination": "/digital-marketing-campaigns-dubai",
+      "permanent": true
+    }
   ]
 }

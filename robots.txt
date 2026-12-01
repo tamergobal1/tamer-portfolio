@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tamer-portfolio-fowp.vercel.app/sitemap.xml

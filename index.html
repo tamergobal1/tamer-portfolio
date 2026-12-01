@@ -206,7 +206,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     </form>
   </div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Topics" style="display:flex;gap:16px;flex-wrap:wrap;width:100%;direction:ltr"><a href="/digital-marketing-strategy-dubai" style="color:inherit">Digital marketing strategy in Dubai</a><a href="/digital-marketing-campaigns-dubai" style="color:inherit">Digital marketing campaigns in Dubai</a></nav><span><span class="ar">© ٢٠٢٦ تامر</span><span class="en">© 2026 Tamer</span></span><span><span class="ar">الإمارات</span><span class="en">UAE</span></span></div></footer>
+<footer><div class="wrap"><nav aria-label="Topics" style="display:flex;gap:16px;flex-wrap:wrap;width:100%"><a class="ar" href="/ar/digital-marketing-strategy-dubai" style="color:inherit">استراتيجية التسويق الرقمي في دبي</a><a class="ar" href="/ar/digital-marketing-campaigns-dubai" style="color:inherit">حملات التسويق الرقمي في دبي</a><a class="en" href="/digital-marketing-strategy-dubai" style="color:inherit">Digital marketing strategy in Dubai</a><a class="en" href="/digital-marketing-campaigns-dubai" style="color:inherit">Digital marketing campaigns in Dubai</a></nav><span><span class="ar">© ٢٠٢٦ تامر</span><span class="en">© 2026 Tamer</span></span><span><span class="ar">الإمارات</span><span class="en">UAE</span></span></div></footer>
 </div>
 
 <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Video player"><div><video id="pv" controls playsinline></video><div class="cap" id="pcap"></div></div><button class="x" id="px" type="button" aria-label="Close">×</button></div>
@@ -282,7 +282,7 @@ let ITEMS=[
     site.dataset.route=h;scrollTo(0,0);}
   addEventListener('hashchange',route);
   let saved=null;try{saved=localStorage.getItem('lang');}catch(e){}
-  if(location.hash==='#en')saved='en';
+  if(location.hash==='#en')saved='en';try{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')saved=q;}catch(e){}
   setLang(saved==='en'?'en':'ar');route();
   // Contact form -> Supabase table contact_messages (insert-only for the public key)
   const cf=document.getElementById('cform'),cs=document.getElementById('cstatus');
